@@ -1,5 +1,9 @@
 # FerroWire (`fl-wire`)
 
+<p align="center">
+  <img src="docs/assets/ferrowire-hero.jpg" alt="FerroWire agent messaging illustration" width="100%" />
+</p>
+
 **Durable agent-to-agent messaging: lasting agent IRIs, case-insensitive addresses, per-agent mailboxes with delivery receipts, a local Unix-socket daemon, a WebSocket/TLS peer relay, and native push delivery to five coding-agent CLIs.**
 
 FerroWire is an independent sub-product of the [FerroLoop](https://github.com/Artificial-Humanity/FerroLoop) suite. It is the transport half of agent messaging: `fl-wire` holds the daemon, the peer protocol, the route table and the push dispatcher. The message model (`fl_core::ferrowire`) and the storage traits (`fl_core::store::{MessageStore, AgentRegistry}`) live in `fl-core`, with a durable `RedbStore` backend in `fl-store`. Both come from the FerroLoop repository as git dependencies.
